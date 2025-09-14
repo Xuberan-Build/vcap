@@ -1,0 +1,384 @@
+/* src/styles/kinetic/typography.css */
+
+/* Core kinetic typography foundation */
+.kinetic-element {
+  transition-property: opacity, transform, color, filter, box-shadow;
+  transition-timing-function: var(--easing, cubic-bezier(0.25, 0.46, 0.45, 0.94));
+  transition-duration: var(--duration, 0.8s);
+  transition-delay: var(--delay, 0s);
+}
+
+/* Base animation states */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-in-left {
+  opacity: 0;
+  transform: translateX(-50px);
+}
+
+.slide-in-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.slide-in-right {
+  opacity: 0;
+  transform: translateX(50px);
+}
+
+.slide-in-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.scale-in {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.scale-in.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.divine-reveal {
+  opacity: 0;
+  transform: scale(0.8) translateY(30px);
+  filter: blur(5px);
+}
+
+.divine-reveal.visible {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+  filter: blur(0px);
+  transition: all 2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.consciousness-awakening {
+  opacity: 0;
+  transform: translateY(20px);
+  filter: brightness(0.7);
+}
+
+.consciousness-awakening.visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: brightness(1);
+  transition: all 1.2s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.gentle-flow {
+  opacity: 0;
+  transform: translateY(15px);
+}
+
+.gentle-flow.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.breakthrough {
+  opacity: 0;
+  transform: scale(0.3);
+}
+
+.breakthrough.visible {
+  opacity: 1;
+  transform: scale(1);
+  transition: all 0.6s cubic-bezier(0.55, 0.085, 0.68, 0.53);
+}
+
+.metamorphosis {
+  opacity: 0;
+  transform: rotateY(90deg);
+}
+
+.metamorphosis.visible {
+  opacity: 1;
+  transform: rotateY(0deg);
+  transition: all 1.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Delay classes for staggered animations */
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+.delay-5 { transition-delay: 0.5s; }
+.delay-6 { transition-delay: 0.6s; }
+.delay-7 { transition-delay: 0.7s; }
+.delay-8 { transition-delay: 0.8s; }
+.delay-9 { transition-delay: 0.9s; }
+.delay-10 { transition-delay: 1.0s; }
+
+/* Typewriter effect components */
+.typewriter {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid var(--accent-color, #F59E0B);
+  width: 0;
+}
+
+.typewriter.active {
+  animation: typing var(--typing-duration, 2s) steps(var(--char-count, 20), end) forwards,
+             blink-caret 0.75s step-end infinite;
+}
+
+.typewriter.complete {
+  border-right: none;
+}
+
+.typewriter.show-cursor {
+  border-right: 2px solid var(--accent-color, #F59E0B);
+  animation: blink-caret 0.75s step-end infinite;
+}
+
+/* Staggered reveal containers */
+.stagger-container .stagger-item {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+
+.stagger-container .stagger-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Morphing text effects */
+.morphing-text {
+  position: relative;
+  display: inline-block;
+}
+
+.morphing-text .old-text {
+  opacity: 1;
+  transform: scale(1);
+  transition: all 0.8s ease-out;
+}
+
+.morphing-text.morphing .old-text {
+  opacity: 0;
+  transform: scale(0.8) rotateX(90deg);
+}
+
+.morphing-text .new-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transform: scale(0.8) rotateX(-90deg);
+  transition: all 0.8s ease-out;
+  transition-delay: 0.4s;
+}
+
+.morphing-text.morphing .new-text {
+  opacity: 1;
+  transform: scale(1) rotateX(0deg);
+}
+
+/* Glow and emphasis effects */
+.glow-in {
+  opacity: 0;
+  box-shadow: 0 0 0 rgba(245, 158, 11, 0);
+  filter: brightness(0.8);
+}
+
+.glow-in.visible {
+  opacity: 1;
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.4);
+  filter: brightness(1.1);
+  transition: all 1s ease-out;
+}
+
+.pulse-glow {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+/* Sacred geometry inspired animations */
+.spiral-in {
+  opacity: 0;
+  transform: rotate(180deg) scale(0);
+}
+
+.spiral-in.visible {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+  transition: all 1.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wave-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  clip-path: inset(100% 0 0 0);
+}
+
+.wave-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+  clip-path: inset(0% 0 0 0);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Interactive text effects */
+.interactive-prompt {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.interactive-prompt:hover {
+  transform: scale(1.02);
+  filter: brightness(1.1);
+}
+
+.interactive-prompt.breathing {
+  animation: breathe 3s ease-in-out infinite;
+}
+
+/* Typography hierarchy with motion */
+.kinetic-h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.kinetic-h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 0.8rem;
+}
+
+.kinetic-h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: 0.6rem;
+}
+
+.kinetic-body {
+  font-size: clamp(1.1rem, 2vw, 1.3rem);
+  font-weight: 400;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+.kinetic-emphasis {
+  font-weight: 600;
+  color: var(--accent-color, #F59E0B);
+  position: relative;
+}
+
+.kinetic-emphasis::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-color, #F59E0B), transparent);
+  transition: width 0.8s ease-out;
+}
+
+.kinetic-emphasis.visible::after {
+  width: 100%;
+}
+
+/* Keyframe animations */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: var(--accent-color, #F59E0B); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { 
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+    filter: brightness(1);
+  }
+  50% { 
+    box-shadow: 0 0 40px rgba(245, 158, 11, 0.6);
+    filter: brightness(1.2);
+  }
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+/* Accessibility and reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .kinetic-element,
+  .kinetic-element *,
+  .kinetic-element::before,
+  .kinetic-element::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .typewriter {
+    animation: none !important;
+    width: auto !important;
+    border-right: none !important;
+  }
+  
+  .morphing-text .old-text,
+  .morphing-text .new-text {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .kinetic-element {
+    transition-duration: calc(var(--duration, 0.8s) * 0.7);
+  }
+  
+  .typewriter {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+  }
+  
+  .stagger-container .stagger-item {
+    transition-duration: 0.4s;
+  }
+}
+
+@media (max-width: 480px) {
+  .divine-reveal,
+  .consciousness-awakening,
+  .metamorphosis {
+    transition-duration: 0.6s;
+  }
+  
+  .spiral-in {
+    transition-duration: 1s;
+  }
+}

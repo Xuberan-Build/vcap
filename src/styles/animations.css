@@ -461,3 +461,4 @@ button:focus-visible,
   animation: dimensionalShift 3s ease-in-out infinite,
              enlightenmentShimmer 5s linear infinite;
 }
+@import "./kinetic/typography.css";

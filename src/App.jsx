@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react'
 import Reveal from 'reveal.js'
 import TitleSlide from './components/slides/TitleSlide'
+import TitleSlideEnhanced from './components/slides/enhanced/TitleSlideEnhanced'
 import FoundationSection from './components/slides/FoundationSlides/FoundationSection'
 import PresuppositionSection from './components/slides/PresuppositionSlides/PresuppositionSection'
 import IdentitySection from './components/slides/IdentitySlides/IdentitySection'
@@ -12,17 +13,18 @@ function App() {
   const deckRef = useRef(null)
   const revealRef = useRef(null)
 
+  // Toggle between enhanced and original slides
+  const useEnhancedSlides = true; // Set to false to use original slides
+
   useEffect(() => {
     if (deckRef.current && !revealRef.current) {
       revealRef.current = new Reveal(deckRef.current, {
-        // Disable Reveal's sizing to let our CSS handle layout
         width: '100%',
         height: '100%',
         margin: 0,
         minScale: 1,
         maxScale: 1,
         
-        // Navigation settings
         hash: true,
         controls: false,
         progress: false,
@@ -31,22 +33,20 @@ function App() {
         loop: false,
         fragments: true,
         
-        // Transitions
         transition: 'slide',
         transitionSpeed: 'default',
         backgroundTransition: 'fade',
         
-        // Disable responsive scaling
         respondToHashChanges: true,
         disableLayout: false
       })
 
-      // Expose Reveal to window for navigation components
       window.Reveal = revealRef.current
 
       revealRef.current.initialize().then(() => {
         console.log('Reveal.js initialized successfully')
         console.log('Total slides:', revealRef.current.getTotalSlides())
+        console.log('Enhanced slides:', useEnhancedSlides ? 'enabled' : 'disabled')
       }).catch(err => {
         console.error('Reveal.js initialization error:', err)
       })
@@ -73,7 +73,7 @@ function App() {
       
       <div className="reveal" ref={deckRef}>
         <div className="slides">
-          <TitleSlide />
+          {useEnhancedSlides ? <TitleSlideEnhanced /> : <TitleSlide />}
           <FoundationSection />
           <PresuppositionSection />
           <IdentitySection />
