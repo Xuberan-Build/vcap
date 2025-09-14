@@ -1,0 +1,212 @@
+{
+  "networkDiagram": {
+    "nodeCount": 50,
+    "connectionDistance": 100,
+    "animationSpeed": 0.5,
+    "colors": {
+      "nodes": "rgba(255, 255, 255, 0.8)",
+      "connections": "rgba(255, 255, 255, 0.1)"
+    },
+    "purpose": "Represent interconnected consciousness on title slide"
+  },
+  "processFlow": {
+    "steps": [
+      {
+        "number": 1,
+        "title": "Identify Presuppositions",
+        "description": "Uncover hidden beliefs driving your behavior",
+        "color": "#6B46C1"
+      },
+      {
+        "number": 2,
+        "title": "Transform Identity",
+        "description": "Align who you are with who you want to become",
+        "color": "#7C3AED"
+      },
+      {
+        "number": 3,
+        "title": "Clarify Values",
+        "description": "Connect with what truly matters to you",
+        "color": "#0F766E"
+      },
+      {
+        "number": 4,
+        "title": "Bridge the Gap",
+        "description": "Close the space between values and behavior",
+        "color": "#059669"
+      },
+      {
+        "number": 5,
+        "title": "Embody Change",
+        "description": "Live from your new aligned identity",
+        "color": "#F59E0B"
+      }
+    ]
+  },
+  "transformationStates": {
+    "before": [
+      "Constant self-doubt",
+      "Procrastination",
+      "Imposter syndrome",
+      "Inconsistent results",
+      "Energy drain"
+    ],
+    "after": [
+      "Unshakeable confidence",
+      "Natural motivation",
+      "Authentic authority",
+      "Consistent growth",
+      "Effortless flow"
+    ],
+    "arrowStyle": "cosmic-gradient"
+  },
+  "beliefHierarchy": {
+    "levels": [
+      {
+        "name": "Self-Esteem",
+        "description": "How you feel about yourself",
+        "position": "top",
+        "color": "#F59E0B"
+      },
+      {
+        "name": "Self-Concept",
+        "description": "Who you think you are",
+        "position": "upper-middle",
+        "color": "#7C3AED"
+      },
+      {
+        "name": "Qualities",
+        "description": "What you believe you possess",
+        "position": "lower-middle",
+        "color": "#0F766E"
+      },
+      {
+        "name": "Experiences",
+        "description": "What happens to you",
+        "position": "bottom",
+        "color": "#6B46C1"
+      }
+    ]
+  },
+  "valuesGapVisualization": {
+    "leftSide": {
+      "title": "What You Value",
+      "examples": ["Excellence", "Integrity", "Growth", "Impact", "Freedom"],
+      "color": "#059669"
+    },
+    "rightSide": {
+      "title": "Qualities You Think You Have",
+      "examples": ["Inconsistent", "Imperfect", "Stuck", "Small impact", "Constrained"],
+      "color": "#EF4444"
+    },
+    "bridge": {
+      "title": "The Bridge",
+      "description": "Aligning identity with values",
+      "color": "#F59E0B"
+    }
+  },
+  "presuppositionVisuals": {
+    "mapTerritory": {
+      "territory": {
+        "title": "The Territory (Reality)",
+        "characteristics": ["Infinite complexity", "Constantly changing", "Beyond full comprehension"],
+        "visual": "organic-flowing-shapes"
+      },
+      "map": {
+        "title": "Your Map (Perception)",
+        "characteristics": ["Limited perspective", "Filtered through beliefs", "Can be updated"],
+        "visual": "geometric-grid-overlay"
+      }
+    },
+    "matrixMind": {
+      "steps": [
+        {
+          "number": 1,
+          "title": "Something Happens",
+          "description": "External event occurs"
+        },
+        {
+          "number": 2,
+          "title": "Delete, Distort, Generalize",
+          "description": "Your mind filters the information"
+        },
+        {
+          "number": 3,
+          "title": "Internal Representation",
+          "description": "You create meaning from the filtered data"
+        },
+        {
+          "number": 4,
+          "title": "State & Behavior",
+          "description": "Your emotional state and actions follow"
+        }
+      ]
+    }
+  },
+  "timelineVisualization": {
+    "phases": [
+      {
+        "marker": "TODAY",
+        "title": "Foundation Set",
+        "tasks": [
+          "Understand presuppositions",
+          "Identify current identity",
+          "Clarify core values"
+        ],
+        "color": "#6B46C1"
+      },
+      {
+        "marker": "WEEK 1",
+        "title": "Integration Begins",
+        "tasks": [
+          "Practice new beliefs daily",
+          "Start acting from new identity",
+          "Align one behavior with values"
+        ],
+        "color": "#7C3AED"
+      },
+      {
+        "marker": "MONTH 1",
+        "title": "Momentum Builds",
+        "tasks": [
+          "New patterns become natural",
+          "Evidence of change accumulates",
+          "Others notice your transformation"
+        ],
+        "color": "#0F766E"
+      },
+      {
+        "marker": "90 DAYS",
+        "title": "New Normal",
+        "tasks": [
+          "Operating from aligned identity",
+          "Consistent values-based decisions",
+          "Breakthrough results appearing"
+        ],
+        "color": "#059669"
+      }
+    ]
+  },
+  "takeawayIcons": {
+    "presuppositions": {
+      "icon": "🧠",
+      "title": "Presuppositions",
+      "message": "Your beliefs shape your reality - choose them consciously"
+    },
+    "identity": {
+      "icon": "🎯",
+      "title": "Identity",
+      "message": "Who you think you are determines what you do"
+    },
+    "values": {
+      "icon": "💎",
+      "title": "Values",
+      "message": "Alignment between values and actions creates flow"
+    },
+    "transformation": {
+      "icon": "🚀",
+      "title": "Transformation",
+      "message": "Change happens from the inside out, not outside in"
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "timers": {
+    "integrationBreak": {
+      "duration": 600,
+      "label": "Integration Break",
+      "message": "Take a moment to integrate what you've learned",
+      "instructions": "Breathe deeply and reflect on what resonated with you",
+      "slides": [5, 19]
+    },
+    "valueElicitation": {
+      "duration": 2700,
+      "label": "Values Deep Dive",
+      "message": "Complete your values elicitation process",
+      "instructions": "Follow the guided process to identify your core values",
+      "slides": [24]
+    },
+    "identityWork": {
+      "duration": 1800,
+      "label": "Identity Integration",
+      "message": "Create your new identity statement",
+      "instructions": "Write your aligned identity and gather supporting evidence",
+      "slides": [25]
+    }
+  },
+  "reflectionPrompts": [
+    {
+      "slide": 1,
+      "type": "identity_shift",
+      "prompt": "What old story about yourself are you ready to release?",
+      "placeholder": "I used to believe that I was...",
+      "followUp": "What new truth are you ready to embrace instead?"
+    },
+    {
+      "slide": 2,
+      "type": "problem_awareness",
+      "prompt": "Where have you been looking for external solutions to internal challenges?",
+      "placeholder": "I've been trying to fix my business by...",
+      "followUp": "What inner work have you been avoiding?"
+    },
+    {
+      "slide": 4,
+      "type": "vision_activation",
+      "prompt": "What would change in your business if you operated from complete confidence?",
+      "placeholder": "If I truly believed in myself, I would...",
+      "followUp": "What's one action you could take today from that confident identity?"
+    },
+    {
+      "slide": 9,
+      "type": "belief_examination",
+      "prompt": "What's one limiting belief that's been running your life?",
+      "placeholder": "I've always believed that...",
+      "followUp": "What evidence do you have that contradicts this belief?"
+    },
+    {
+      "slide": 18,
+      "type": "identity_exploration",
+      "prompt": "Who would you be if you removed all limiting beliefs?",
+      "placeholder": "Without my limitations, I am...",
+      "followUp": "What's one way you can embody this identity today?"
+    }
+  ],
+  "actionItems": [
+    {
+      "category": "immediate",
+      "timeFrame": "Today (30-45 minutes)",
+      "priority": "high",
+      "items": [
+        {
+          "task": "Complete your values elicitation",
+          "description": "Use the guided process to identify your top 5-7 core values",
+          "timeEstimate": "20 minutes"
+        },
+        {
+          "task": "Identify your top 3 limiting beliefs",
+          "description": "Write down the beliefs that have been holding you back",
+          "timeEstimate": "10 minutes"
+        },
+        {
+          "task": "Write your new identity statement",
+          "description": "Create a clear, empowering statement of who you are",
+          "timeEstimate": "10 minutes"
+        },
+        {
+          "task": "Find 3 pieces of evidence for your new identity",
+          "description": "Look for proof that you already embody aspects of this identity",
+          "timeEstimate": "10 minutes"
+        }
+      ]
+    },
+    {
+      "category": "weekly",
+      "timeFrame": "This Week (Daily practice)",
+      "priority": "high",
+      "items": [
+        {
+          "task": "Practice new presuppositions daily",
+          "description": "Choose 2-3 presuppositions to consciously apply each day",
+          "frequency": "daily"
+        },
+        {
+          "task": "Make one decision from your new identity",
+          "description": "Ask 'What would my aligned self do?' before decisions",
+          "frequency": "daily"
+        },
+        {
+          "task": "Align one behavior with your top value",
+          "description": "Take one action each day that honors your highest value",
+          "frequency": "daily"
+        },
+        {
+          "task": "Journal your transformation insights",
+          "description": "Write down shifts in thinking, feeling, and being",
+          "frequency": "daily"
+        }
+      ]
+    },
+    {
+      "category": "monthly",
+      "timeFrame": "Next 30 Days (Ongoing integration)",
+      "priority": "medium",
+      "items": [
+        {
+          "task": "Embody your new identity consistently",
+          "description": "Live from your aligned identity in all areas of life",
+          "frequency": "ongoing"
+        },
+        {
+          "task": "Track alignment between values and actions",
+          "description": "Weekly review of how well your actions match your values",
+          "frequency": "weekly"
+        },
+        {
+          "task": "Celebrate your transformation wins",
+          "description": "Acknowledge and celebrate evidence of positive change",
+          "frequency": "weekly"
+        },
+        {
+          "task": "Share your journey with others",
+          "description": "Tell someone about your transformation process",
+          "frequency": "as appropriate"
+        }
+      ]
+    }
+  ],
+  "interactiveElements": {
+    "beliefTransformation": {
+      "type": "before_after_comparison",
+      "structure": {
+        "oldBelief": {
+          "prompt": "What limiting belief are you ready to release?",
+          "example": "I'm not good with technology"
+        },
+        "questioning": {
+          "prompts": [
+            "Is this actually true?",
+            "What evidence contradicts this belief?",
+            "How has this belief served me?",
+            "What would be more empowering to believe?"
+          ]
+        },
+        "newBelief": {
+          "prompt": "What empowering belief will you choose instead?",
+          "example": "I can learn any technology I need"
+        }
+      }
+    },
+    "valueElicitationProcess": {
+      "type": "guided_discovery",
+      "steps": [
+        {
+          "step": 1,
+          "title": "Brainstorm Values",
+          "instruction": "List everything that's important to you (10-15 minutes)",
+          "prompts": [
+            "What makes life meaningful?",
+            "What energizes you?",
+            "What would you fight for?",
+            "What do you want to be remembered for?"
+          ]
+        },
+        {
+          "step": 2,
+          "title": "Group Similar Values",
+          "instruction": "Combine related values into themes (5 minutes)",
+          "example": "Group 'adventure, exploration, discovery' under 'Growth'"
+        },
+        {
+          "step": 3,
+          "title": "Prioritize Values",
+          "instruction": "Rank your value groups in order of importance (10 minutes)",
+          "method": "Compare each value against others: 'If I could only have one, which would I choose?'"
+        },
+        {
+          "step": 4,
+          "title": "Define Your Values",
+          "instruction": "Write what each top value means to you specifically (10 minutes)",
+          "example": "'Excellence means consistently delivering my best work, not perfectionism'"
+        },
+        {
+          "step": 5,
+          "title": "Find Evidence",
+          "instruction": "Identify ways you already embody these values (5 minutes)",
+          "purpose": "Build confidence that these values are authentically yours"
+        }
+      ]
+    },
+    "identityIntegration": {
+      "type": "identity_crafting",
+      "framework": {
+        "currentIdentity": {
+          "prompt": "How do you currently see yourself?",
+          "areas": ["professional", "personal", "spiritual", "relationships"]
+        },
+        "desiredIdentity": {
+          "prompt": "Who do you want to become?",
+          "alignment": "Must align with your core values"
+        },
+        "evidenceGathering": {
+          "categories": [
+            "Past achievements",
+            "Natural talents",
+            "Values you live",
+            "Feedback from others",
+            "Moments of flow"
+          ]
+        },
+        "dailyEmbodiment": {
+          "practices": [
+            "Morning identity affirmation",
+            "Decision-making filter",
+            "Behavior alignment check",
+            "Evening reflection"
+          ]
+        }
+      }
+    }
+  },
+  "engagementTechniques": {
+    "neurodivergentConsiderations": [
+      "Visual progress indicators",
+      "Clear time boundaries",
+      "Option to pause and process",
+      "Multiple input methods (visual, auditory, kinesthetic)",
+      "Reduced cognitive load per interaction",
+      "Immediate feedback for actions"
+    ],
+    "spiritualAlignment": [
+      "Sacred geometry in visual design",
+      "Consciousness-expanding language",
+      "Integration and reflection periods",
+      "Connection to higher purpose",
+      "Honoring the inner journey"
+    ],
+    "entrepreneurialFocus": [
+      "Business application examples",
+      "ROI of inner work",
+      "Strategic thinking integration",
+      "Leadership development",
+      "Innovation through alignment"
+    ]
+  }
+}
