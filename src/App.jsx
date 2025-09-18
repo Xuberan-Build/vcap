@@ -6,7 +6,7 @@ import FoundationSection from './components/slides/FoundationSlides/FoundationSe
 import PresuppositionSection from './components/slides/PresuppositionSlides/PresuppositionSection'
 import IdentitySection from './components/slides/IdentitySlides/IdentitySection'
 import ActionSection from './components/slides/ActionSlides/ActionSection'
-import Navigation from './components/ui/Navigation'
+// import Navigation from './components/ui/Navigation'
 import ProgressBar from './components/ui/ProgressBar'
 
 function App() {
@@ -37,6 +37,9 @@ function App() {
         transitionSpeed: 'default',
         backgroundTransition: 'fade',
         
+        // ADDED: Vertical slide navigation support
+        navigationMode: 'default',
+        
         respondToHashChanges: true,
         disableLayout: false
       })
@@ -47,6 +50,7 @@ function App() {
         console.log('Reveal.js initialized successfully')
         console.log('Total slides:', revealRef.current.getTotalSlides())
         console.log('Enhanced slides:', useEnhancedSlides ? 'enabled' : 'disabled')
+        console.log('Vertical navigation: enabled')
       }).catch(err => {
         console.error('Reveal.js initialization error:', err)
       })
@@ -69,7 +73,7 @@ function App() {
   return (
     <div className="app">
       <ProgressBar />
-      <Navigation />
+      {/* <Navigation /> */}
       
       <div className="reveal" ref={deckRef}>
         <div className="slides">

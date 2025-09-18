@@ -1,5 +1,3 @@
-/* src/styles/kinetic/typography.css */
-
 /* Core kinetic typography foundation */
 .kinetic-element {
   transition-property: opacity, transform, color, filter, box-shadow;
@@ -59,7 +57,7 @@
   opacity: 1;
   transform: scale(1) translateY(0);
   filter: blur(0px);
-  transition: all 2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  transition: all 2s cubic-bezier(0.68, -0.55, 0.265, 1.55) 0.1s;
 }
 
 .consciousness-awakening {
@@ -294,6 +292,21 @@
   width: 100%;
 }
 
+/* Reveal.js integration for slide-based animations */
+.reveal .slides section:not(.present) .divine-reveal {
+  opacity: 0;
+  transform: scale(0.8) translateY(30px);
+  filter: blur(5px);
+  transition: none;
+}
+
+.reveal .slides section.present .divine-reveal {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+  filter: blur(0px);
+  transition: all 2s cubic-bezier(0.68, -0.55, 0.265, 1.55) 0.1s;
+}
+
 /* Keyframe animations */
 @keyframes typing {
   from { width: 0; }
@@ -381,4 +394,59 @@
   .spiral-in {
     transition-duration: 1s;
   }
+}
+/* Micro-slide navigation */
+.presupposition-container {
+  position: relative;
+  min-height: 100vh;
+}
+
+.micro-navigation {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  z-index: 100;
+}
+
+.nav-button {
+  background: rgba(245, 158, 11, 0.2);
+  border: 1px solid #F59E0B;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-button:hover:not(:disabled) {
+  background: rgba(245, 158, 11, 0.4);
+  transform: translateY(-2px);
+}
+
+.nav-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.slide-indicator {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.indicator-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.indicator-dot.active {
+  background: #F59E0B;
+  transform: scale(1.2);
 }
